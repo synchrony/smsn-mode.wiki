@@ -1,6 +1,20 @@
+This page contains a description of all of the main command shortcuts supported in Brain-mode.  Some experimental or less frequently used commands are omitted.
+
 # Graph views
 
 Brain-mode presents a graph of atoms using tree-like partial views.  A number of commands exist for changing the type and parameters of a view: forward or backward with respect to the direction of parent-child relationships, shallow or deep, and public or private.
+
+### Open atom view (C-c t)
+
+This command creates a new view with the atom at point as root.  This is the usual way to navigate from atom to atom.  All parameters of the current view are applied to the new view.
+
+### Update view (C-c u)
+
+This command refreshes the current atom view from the graph back-end.  Any changes made to the view buffer are discarded.
+
+### Push view (C-c p)
+
+This command pushes the current atom view to the graph back-end.  A difference is computed between the current state of the view and a corresponding view on the back-end, then the difference is applied, updating the graph to match the view.  This is the usual way to edit a knowledge base through Brain-mode.
 
 ### Change height of view (C-c C-d [n])
 
@@ -63,6 +77,14 @@ These annotations can be modified and pushed back into the graph to update the a
 
 A convenience function to soft-wrap long lines in views.
 
+### Set value truncation length (C-c C-v t)
+
+Long atom values are truncated by default in search views, which cuts down on the size of the buffer and helps make large search views more readable.  This command lets you override the default setting.  With a setting of 80, displayed values are limited to 80 characters, and terminated with a "[...]" string.  With a setting of zero, values are not truncated.
+
+### History view (C-c h)
+
+This command displays a list of the last atoms visited.
+
 # Navigation and search
 
 ### Visit alias in browser (C-c C-t C-a b)
@@ -78,9 +100,26 @@ After you push the view, you can visit the page by placing point on the atom and
 
 If the value of an atom is a raw URL (as opposed to an atom with a URL as its `@alias`), this command lets you visit that URL in your system's default browser.
 
+### Visit URL at point (C-c b)
+
+Provided that there is a URL at point, this command will open it in the system's default browser.  The entire value of the atom at point need not be a URL.
+
 ### Free-text search (C-c s)
 
 One of the simplest way to find atoms is by searching on their values.  Exend-o-Brain inherits Neo4j's Lucene query syntax, a reference of which can be found [here](http://lucene.apache.org/core/3_5_0/queryparsersyntax.html).  For example, to find atoms which mention Albert Einstein, type "Albert Einstein" at the prompt.  To find people whose name begins with Albert, type "Albert*".  A list of search results, ordered by a combination of relevance and atom `@weight`, is provided in a new buffer.
+
+### Acronym search (C-c a)
+
+Atoms with name-like values are indexed not only on the complete value, but also on the first letters of each word.  This command searches on these "acronyms" using Lucene syntax.  For example, a search on "ae" will retrieve Albert Einstein.  A search on "ae*" will retrieve Albert Einstein as well as the atom named "Albert Einstein's family".
+
+### Shortcut search (C-c o)
+
+The `@shortcut` property is used to store user-defined shortcuts for atoms.  These are typically set using the Ripple client, but may be set in Brain-mode using an annotation, e.g.
+```
+* my slideshow on the Great Collapsing Hrung disaster
+  @shortcut gch
+```
+This command allows you to search for the atom with a given shortcut.
 
 ### Search external services (C-c C-t C-b [aedgmstwy])
 
@@ -178,7 +217,9 @@ Extend-o-Brain contains an experimental class inference system which is normally
 
 A special feature for those in academia.  Write your PhD thesis in Brain-mode and export it in LaTeX!  It has been done.
 
-# Miscellaneous commands
+# Global graph operations
+
+These commands are used to manage the graph from the top down.
 
 ### Find isolated atoms (C-c C-I f)
 
@@ -187,6 +228,20 @@ This command finds all atoms with no connections to other atoms, displaying them
 ### Remove isolated atoms (C-c C-I r)
 
 This command removes from the graph all atoms with no connections to other atoms, i.e. all atoms retrieved with "find isolated atoms" (C-c C-I f).
+
+### Find duplicate atoms (C-c d)
+
+This command finds all atoms with identical values, and displays them in a buffer.  For example, two distinct atoms with the value "John Doe" should be retrieved.
+
+### Find root atoms (C-c f)
+
+This command finds all atoms with no parents.  It may be used to discover components of the graph which are not well connected.
+
+# Miscellaneous commands
+
+### Infer classes (C-c i)
+
+While automated class inference is disabled by default, you can manually execute a round of inference using this command.  Four rounds are needed to classify all atoms in a fresh graph.
 
 ### Insert current date (C-c C-a d)
 
@@ -225,31 +280,6 @@ This command displays a selection of properties of the atom at point.
 
 If the value of the atom at point is a LaTeX math expression (e.g. $frac{2}{3}$), this command will render and display it.
 
+### Toggle Emacspeak between "quiet" and "talkative" (C-c C-v s)
 
-    · :kFmgECW: C-c C-v s -- toggle Emacspeak between "quiet" and "talkative"
-    · :tLZUWKR: C-c C-v t -- set value truncation length
-    · :I_jzFds: C-c C-w C-d [n] -- set default weight
-    · :E1Nq-Nc: C-c C-w C-m [n] -- set minimum weight
-    · :73P0KAX: C-c a -- acronym search
-    · :lUO1IMM: C-c b -- visit URL at point
-    · :fks754s: C-c d -- find duplicates
-    · :dMglV74: C-c f -- find roots
-    · :l-eu7j8: C-c h -- history view
-    · :H_kwLRd: C-c i -- infer types
-    · :NDHQa8E: C-c o -- shortcut search
-    · :D4KYPf3: C-c P -- get a list of priorities
-    · :kBzupOY: C-c p -- push a view
-    · :yPrGUxI: C-c r -- execute Ripple query
-    · :h1Re1D3: C-c s -- keyword search
-    · :pJxWEmG: C-c t -- open target view
-    · :tWn13Fe: C-c u -- update view
-    · :fJT9D5P: C-c v -- Extendo events view
-+ :xTmRA5N: Bash script to check for Brain-mode methods which don't need to start with "brain-"
-    · :tEoibX9: {{{
-FILE=/Users/josh/projects/fortytwo/smsn/brain/src/main/lisp/brain-mode.el
-
-cat $FILE | grep "define-key brain-mode-map"|sed 's/.*")//'|sed 's/;;.*//'|sed 's/).*//'|tr '\t' ' ' | sed 's/^ *//'|sed 's/^.//'|sed 's/ .*//' | sed 's/-prompt//' | sort -u > /tmp/map.txt
-cat $FILE | grep "defun brain" | sed 's/.*defun *//' | sed 's/ .*//' | sed 's/-prompt//' | sort -u > /tmp/all.txt
-
-diff /tmp/all.txt /tmp/map.txt
-}}}
+Emacspeak is enabled for the Monomanual Typeatron application included with SmSn, for "eyes-free" interaction with the knowledge base.  This command turns the speech output [on and off](http://www.gbnet.net/net/Linux/docs/HOWTO/Emacspeak-HOWTO-5.html).
