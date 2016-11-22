@@ -4,10 +4,6 @@ This page contains a description of all of the main command shortcuts supported 
 
 Brain-mode presents a graph of atoms using tree-like partial views.  A number of commands exist for changing the type and parameters of a view: forward or backward with respect to the direction of parent-child relationships, shallow or deep, and public or private.
 
-### Open atom view (C-c t)
-
-This command creates a new view with the atom at point as root.  This is the usual way to navigate from atom to atom.  All parameters of the current view are applied to the new view.
-
 ### Update view (C-c u)
 
 This command refreshes the current atom view from the graph back-end.  Any changes made to the view buffer are discarded.
@@ -86,6 +82,12 @@ Long atom values are truncated by default in search views, which cuts down on th
 This command displays a list of the last atoms visited.
 
 # Navigation and search
+
+These commands are used to retrieve atoms from the graph back-end, and to navigate from atom to atom.
+
+### Open atom view (C-c t)
+
+This command creates a new view with the atom at point as root.  This is the usual way to navigate from atom to atom.  All parameters of the current view are applied to the new view.
 
 ### Visit alias in browser (C-c C-t C-a b)
 
