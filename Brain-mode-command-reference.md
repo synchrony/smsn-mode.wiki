@@ -70,7 +70,7 @@ This command consumes a number from 1 to 7 (or one of the digits [asdf], represe
 To expand the following view to two levels:
 ```
 + my big list of things
-+ my other big list of things
++ my not-quite-so-big list of things
 ```
 Type "C-c C-d 2":
 ```
