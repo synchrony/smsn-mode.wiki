@@ -1,6 +1,6 @@
 # Graph views
 
-Brain-mode presents a graph of atoms using tree-like views.  A number of commands exist for changing the type and parameters of a view.
+Brain-mode presents a graph of atoms using tree-like partial views.  A number of commands exist for changing the type and parameters of a view: forward or backward with respect to the direction of parent-child relationships, shallow or deep, and public or private.
 
 ### Change height of view (C-c C-d [n])
 
@@ -27,6 +27,41 @@ Views may be restricted to various levels of `@sharability` according to a buffe
 ### Set default sharability (C-c C-s C-d [n])
 
 Normally, the default `@sharability` for the view -- i.e. the `@sharability` of new atoms created in the view -- is set to the `@sharability` of the root of the view.  Use this command to set a new default, typing [1-4] or [asdf] for 0.25 through 1.0 after the prompt.
+
+### Switch to forward view (C-c C-v f)
+
+Views in Brain-mode are "forward" by default: the children of an atom in the tree view are its children in the graph.  This command switches back to the default view.
+
+### Switch to backward view (C-c C-v b)
+
+A "backward" view shows an atom's parents beneath the atom in the tree view, grandparents beneath those, and so on.  This command switches to a "backward" view from a forward view.
+
+### Toggle inference view style (C-c C-v i)
+
+Switches between the default view style and the inference view style.  The latter is only meaningful if class inference is enabled.
+
+### Switch to read-only view (C-c C-v r)
+
+Brain-mode view buffers are editable by default.  This command allows you to protect a buffer by making it read-only.
+
+### Switch to read-write view (C-c C-v e)
+
+This command allows you to make the current view buffer editable (the default setting).
+
+### Toggle properties visible (C-c C-v p)
+
+Normally, atom properties are seen only as colors and fonts.  This command makes editable properties explicit, appending annotations beneath each atom.  For example:
+```
++ Arthur Dent
+    @sharability 1
+    @weight      0.75
+    @alias       http://dbpedia.org/resource/Arthur_Dent
+```
+These annotations can be modified and pushed back into the graph to update the atom's properties.
+
+### Toggle line wrap (C-c C-v)
+
+A convenience function to soft-wrap long lines in views.
 
 # Navigation and search
 
@@ -174,18 +209,23 @@ This command inserts the current local time in a hh:mm:ss format, e.g.
 10:35:23
 ```
 
+### Copy atom's value to clipboard (C-c C-t c)
 
-    · :PRRLXc9: C-c C-t c -- copy target value to clipboard
-    · :PSV7a1O: C-c C-t i -- get target info
-    · :LSwYj7Q: C-c C-t l -- see Latex math preview of target value
-    · :klvtYao: C-c C-t r -- copy target reference to clipboard
-    · :fYUIARZ: C-c C-v ; -- toggle line wrap
-    · :xdANk2V: C-c C-v b -- switch to backward view
-    · :uBkW1pk: C-c C-v e -- switch to editable view
-    · :zcTHUw3: C-c C-v f --  switch to forward view
-    · :EcafXu0: C-c C-v i -- toggle inference view style
-    · :JgktbI-: C-c C-v p -- toggle "properties" view
-    · :kb1106F: C-c C-v r -- switch to read-only view
+This command copies the value of an atom to the system clipboard (as opposed to the Emacs kill ring).
+
+### Copy atom reference to clipboard (C-c r)
+
+This command will copy a reference for the atom at point to the system clipboard (e.g. "* :SBZFumn:").  This reference can be pasted into another view.
+
+### Get atom info (C-c C-t i)
+
+This command displays a selection of properties of the atom at point.
+
+### View formula in LaTeX (C-c C-t l)
+
+If the value of the atom at point is a LaTeX math expression (e.g. $frac{2}{3}$), this command will render and display it.
+
+
     · :kFmgECW: C-c C-v s -- toggle Emacspeak between "quiet" and "talkative"
     · :tLZUWKR: C-c C-v t -- set value truncation length
     · :I_jzFds: C-c C-w C-d [n] -- set default weight
