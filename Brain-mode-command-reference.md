@@ -4,14 +4,6 @@ This page contains a description of all of the main command shortcuts supported 
 
 Brain-mode presents a graph of atoms using tree-like partial views.  A number of commands exist for changing the type and parameters of a view: forward or backward with respect to the direction of parent-child relationships, shallow or deep, and public or private.
 
-### Update view (C-c u)
-
-This command refreshes the current atom view from the graph back-end.  Any changes made to the view buffer are discarded.
-
-### Push view (C-c p)
-
-This command pushes the current atom view to the graph back-end.  A difference is computed between the current state of the view and a corresponding view on the back-end, then the difference is applied, updating the graph to match the view.  This is the usual way to edit a knowledge base through Brain-mode.
-
 ### Change height of view (C-c C-d [n])
 
 This command consumes a number from 1 to 7 (or one of the digits [asdf], representing 1-4) and sets the maximum depth of the view; a depth of 1 includes only the children of the current root atom, whereas a depth of 2 also includes grandchildren, and so on.
@@ -89,6 +81,10 @@ These commands are used to retrieve atoms from the graph back-end, and to naviga
 
 This command creates a new view with the atom at point as root.  This is the usual way to navigate from atom to atom.  All parameters of the current view are applied to the new view.
 
+### Update atom view (C-c u)
+
+This command refreshes the current atom view from the graph back-end.  Any changes made to the view buffer are discarded.
+
 ### Visit alias in browser (C-c C-t C-a b)
 
 The `@alias` property is commonly used to link an atom with a Web page.  Use this command to visit the page associated with the atom in your system's default Web browser.  For example, you can create an atom for the GNU home page using the `@alias` annotation:
@@ -128,6 +124,12 @@ This command allows you to search for the atom with a given shortcut.
 Sometimes it is expedient to search on the text of an atom in an external service such as Google or Wikipedia.  This command provides access to a small set of commonly-used search services including Amazon, eBay, Delicious, Google, Google Maps, Google Scholar, Twitter, Wikipedia, and YouTube.  To search Google using the atom "books by Douglas Adams", for example, type "C-c C-t C-b g" with point at the atom's line in Emacs.
 
 # Editing
+
+Extend-o-Brain uses a lens system for editing; its tree views may be edited as text in Brain-mode's buffers, then mapped back to vertices and nodes on the back end.  There are view-level and atom-level edit operations. 
+
+### Push view (C-c p)
+
+This command pushes the current atom view to the graph back-end.  A difference is computed between the current state of the view and a corresponding view on the back-end, then the difference is applied, updating the graph to match the view.  This is the usual way to edit a knowledge base through Brain-mode.
 
 ## Setting properties
 
