@@ -52,7 +52,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Insert current date (C-c C-a d)](#insert-current-date-c-c-c-a-d)
       * [Insert time (C-c C-a t)](#insert-time-c-c-c-a-t)
       * [Insert current time, with seconds (C-c C-a s)](#insert-current-time-with-seconds-c-c-c-a-s)
-      * [Copy atom's value to clipboard (C-c C-t c)](#copy-atoms-value-to-clipboard-c-c-c-t-c)
+      * [Copy atom's value to clipboard (C-c v)](#copy-atoms-value-to-clipboard-c-c-v)
       * [Copy atom reference to clipboard (C-c r)](#copy-atom-reference-to-clipboard-c-c-r)
       * [Get atom info (C-c C-t i)](#get-atom-info-c-c-c-t-i)
       * [Kill other buffers (C-x C-k o)](#kill-other-buffers-c-x-c-k-o)
@@ -326,7 +326,7 @@ This command inserts the current local time in a hh:mm:ss format, e.g.
 10:35:23
 ```
 
-### Copy atom's value to clipboard (C-c C-t c)
+### Copy atom's value to clipboard (C-c v)
 
 This command copies the value of an atom to the system clipboard (as opposed to the Emacs kill ring).
 
