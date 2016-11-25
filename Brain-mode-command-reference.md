@@ -9,6 +9,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Switch to read-write view (C-c C-v e)](#switch-to-read-write-view-c-c-c-v-e)
       * [Toggle properties visible (C-c C-v p)](#toggle-properties-visible-c-c-c-v-p)
       * [Toggle line wrap (C-c C-v)](#toggle-line-wrap-c-c-c-v)
+      * [Minimize/maximize verbatim blocks (C-c C-v v)](#minimizemaximize-verbatim-blocks-c-c-c-v-v)
       * [Set value truncation length (C-c C-v t)](#set-value-truncation-length-c-c-c-v-t)
       * [History view (C-c h)](#history-view-c-c-h)
 * [Navigation and search](#navigation-and-search)
@@ -111,6 +112,22 @@ These annotations can be modified and pushed back into the graph to update the a
 ### Toggle line wrap (C-c C-v)
 
 A convenience function to soft-wrap long lines in views.
+
+### Minimize/maximize verbatim blocks (C-c C-v v)
+
+Verbatim blocks are used in Brain-mode for text spanning multiple lines.  While you often want to see that text, it sometimes makes the surrounding atoms harder to find.  When you minimize blocks like:
+```
+* {{{
+This is
+a verbatim
+block
+}}}
+```
+They appear like:
+```
+* {{{}}}
+```
+You may push buffers with minimized verbatim blocks without losing their content.
 
 ### Set value truncation length (C-c C-v t)
 
