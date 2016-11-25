@@ -8,7 +8,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Switch to read-only view (C-c C-v r)](#switch-to-read-only-view-c-c-c-v-r)
       * [Switch to read-write view (C-c C-v e)](#switch-to-read-write-view-c-c-c-v-e)
       * [Toggle properties visible (C-c C-v p)](#toggle-properties-visible-c-c-c-v-p)
-      * [Toggle line wrap (C-c C-v ;)](#toggle-line-wrap-c-c-c-v)
+      * [Toggle line wrap (C-c C-v ;)](#toggle-line-wrap-c-c-c-v-)
       * [Minimize/maximize verbatim blocks (C-c C-v v)](#minimizemaximize-verbatim-blocks-c-c-c-v-v)
       * [Set value truncation length (C-c C-v t)](#set-value-truncation-length-c-c-c-v-t)
       * [History view (C-c h)](#history-view-c-c-h)
