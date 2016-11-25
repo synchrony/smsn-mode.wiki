@@ -54,8 +54,6 @@ This page contains a description of all of the main command shortcuts supported 
       * [Copy atom's value to clipboard (C-c C-t c)](#copy-atoms-value-to-clipboard-c-c-c-t-c)
       * [Copy atom reference to clipboard (C-c r)](#copy-atom-reference-to-clipboard-c-c-r)
       * [Get atom info (C-c C-t i)](#get-atom-info-c-c-c-t-i)
-      * [View formula in LaTeX (C-c C-t l)](#view-formula-in-latex-c-c-c-t-l)
-      * [Toggle Emacspeak between "quiet" and "talkative" (C-c C-v s)](#toggle-emacspeak-between-quiet-and-talkative-c-c-c-v-s)
 
 # Graph views
 
@@ -320,11 +318,3 @@ This command will copy a reference for the atom at point to the system clipboard
 ### Get atom info (C-c C-t i)
 
 This command displays a selection of properties of the atom at point.
-
-### View formula in LaTeX (C-c C-t l)
-
-If the value of the atom at point is a LaTeX math expression (e.g. $frac{2}{3}$), this command will render and display it.
-
-### Toggle Emacspeak between "quiet" and "talkative" (C-c C-v s)
-
-Emacspeak is enabled for the Monomanual Typeatron application included with SmSn, for "eyes-free" interaction with the knowledge base.  This command turns the speech output [on and off](http://www.gbnet.net/net/Linux/docs/HOWTO/Emacspeak-HOWTO-5.html).
