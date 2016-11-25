@@ -55,6 +55,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Copy atom's value to clipboard (C-c C-t c)](#copy-atoms-value-to-clipboard-c-c-c-t-c)
       * [Copy atom reference to clipboard (C-c r)](#copy-atom-reference-to-clipboard-c-c-r)
       * [Get atom info (C-c C-t i)](#get-atom-info-c-c-c-t-i)
+      * [Kill other buffers (C-x C-k o)](#kill-other-buffers-c-x-c-k-o)
 
 # Graph views
 
@@ -335,3 +336,7 @@ This command will copy a reference for the atom at point to the system clipboard
 ### Get atom info (C-c C-t i)
 
 This command displays a selection of properties of the atom at point.
+
+### Kill other buffers (C-x C-k o)
+
+Closes all Emacs buffers other than the current one.
