@@ -17,7 +17,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Update atom view (C-c u)](#update-atom-view-c-c-u)
       * [Visit alias in browser (C-c C-t C-a b)](#visit-alias-in-browser-c-c-c-t-c-a-b)
       * [Visit URL in browser (C-c C-t a)](#visit-url-in-browser-c-c-c-t-a)
-      * [Visit URL at point (C-c C-b)](#visit-url-at-point-c-c-b)
+      * [Visit URL at point (C-c C-b)](#visit-url-at-point-c-c-c-b)
       * [Free-text search (C-c s)](#free-text-search-c-c-s)
       * [Acronym search (C-c a)](#acronym-search-c-c-a)
       * [Shortcut search (C-c o)](#shortcut-search-c-c-o)
