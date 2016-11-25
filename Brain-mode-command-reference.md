@@ -43,8 +43,8 @@ This page contains a description of all of the main command shortcuts supported 
       * [Export RDF (C-c C-w r)](#export-rdf-c-c-c-w-r)
       * [Export LaTeX (C-c C-w l)](#export-latex-c-c-c-w-l)
 * [Global graph operations](#global-graph-operations)
-      * [Find isolated atoms (C-c C-I f)](#find-isolated-atoms-c-c-c-i-f)
-      * [Remove isolated atoms (C-c C-I r)](#remove-isolated-atoms-c-c-c-i-r)
+      * [Find isolated atoms (C-c C-i f)](#find-isolated-atoms-c-c-c-i-f)
+      * [Remove isolated atoms (C-c C-i r)](#remove-isolated-atoms-c-c-c-i-r)
       * [Find duplicate atoms (C-c d)](#find-duplicate-atoms-c-c-d)
       * [Find root atoms (C-c f)](#find-root-atoms-c-c-f)
 * [Miscellaneous commands](#miscellaneous-commands)
@@ -287,13 +287,13 @@ A special feature for those in academia.  Write your PhD thesis in Brain-mode an
 
 These commands are used to manage the graph from the top down.
 
-### Find isolated atoms (C-c C-I f)
+### Find isolated atoms (C-c C-i f)
 
 This command finds all atoms with no connections to other atoms, displaying them in a buffer.
 
-### Remove isolated atoms (C-c C-I r)
+### Remove isolated atoms (C-c C-i r)
 
-This command removes from the graph all atoms with no connections to other atoms, i.e. all atoms retrieved with "find isolated atoms" (C-c C-I f).
+This command removes from the graph all atoms with no connections to other atoms, i.e. all atoms retrieved with "find isolated atoms" (C-c C-i f).
 
 ### Find duplicate atoms (C-c d)
 
