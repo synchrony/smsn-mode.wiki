@@ -46,7 +46,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Find isolated atoms (C-c C-i f)](#find-isolated-atoms-c-c-c-i-f)
       * [Remove isolated atoms (C-c C-i r)](#remove-isolated-atoms-c-c-c-i-r)
       * [Find duplicate atoms (C-c d)](#find-duplicate-atoms-c-c-d)
-      * [Find root atoms (C-c f)](#find-root-atoms-c-c-f)
+      * [Find root atoms (C-c C-f)](#find-root-atoms-c-c-c-f)
 * [Miscellaneous commands](#miscellaneous-commands)
       * [Infer classes (C-c i)](#infer-classes-c-c-i)
       * [Insert current date (C-c C-a d)](#insert-current-date-c-c-c-a-d)
@@ -299,7 +299,7 @@ This command removes from the graph all atoms with no connections to other atoms
 
 This command finds all atoms with identical values, and displays them in a buffer.  For example, two distinct atoms with the value "John Doe" should be retrieved.
 
-### Find root atoms (C-c f)
+### Find root atoms (C-c c-f)
 
 This command finds all atoms with no parents.  It may be used to discover components of the graph which are not well connected.
 
