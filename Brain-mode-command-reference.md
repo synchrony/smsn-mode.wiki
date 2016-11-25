@@ -17,7 +17,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Update atom view (C-c u)](#update-atom-view-c-c-u)
       * [Visit alias in browser (C-c C-t C-a b)](#visit-alias-in-browser-c-c-c-t-c-a-b)
       * [Visit URL in browser (C-c C-t a)](#visit-url-in-browser-c-c-c-t-a)
-      * [Visit URL at point (C-c b)](#visit-url-at-point-c-c-b)
+      * [Visit URL at point (C-c C-b)](#visit-url-at-point-c-c-b)
       * [Free-text search (C-c s)](#free-text-search-c-c-s)
       * [Acronym search (C-c a)](#acronym-search-c-c-a)
       * [Shortcut search (C-c o)](#shortcut-search-c-c-o)
@@ -164,7 +164,7 @@ After you push the view, you can visit the page by placing point on the atom and
 
 If the value of an atom is a raw URL (as opposed to an atom with a URL as its `@alias`), this command lets you visit that URL in your system's default browser.
 
-### Visit URL at point (C-c b)
+### Visit URL at point (C-c C-b)
 
 Provided that there is a URL at point, this command will open it in the system's default browser.  The entire value of the atom at point need not be a URL.
 
