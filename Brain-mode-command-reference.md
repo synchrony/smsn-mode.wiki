@@ -3,10 +3,8 @@ This page contains a description of all of the main command shortcuts supported 
 * [Graph views](#graph-views)
       * [Change height of view (C-c C-d [n])](#change-height-of-view-c-c-c-d-n)
       * [Set minimum sharability (C-c C-s C-m [n])](#set-minimum-sharability-c-c-c-s-c-m-n)
-      * [Set default sharability (C-c C-s C-d [n])](#set-default-sharability-c-c-c-s-c-d-n)
       * [Switch to forward view (C-c C-v f)](#switch-to-forward-view-c-c-c-v-f)
       * [Switch to backward view (C-c C-v b)](#switch-to-backward-view-c-c-c-v-b)
-      * [Toggle inference view style (C-c C-v i)](#toggle-inference-view-style-c-c-c-v-i)
       * [Switch to read-only view (C-c C-v r)](#switch-to-read-only-view-c-c-c-v-r)
       * [Switch to read-write view (C-c C-v e)](#switch-to-read-write-view-c-c-c-v-e)
       * [Toggle properties visible (C-c C-v p)](#toggle-properties-visible-c-c-c-v-p)
@@ -85,10 +83,6 @@ Type "C-c C-d 2":
 
 Views may be restricted to various levels of `@sharability` according to a buffer-local minimum.  For example, private (0.25) atoms will not be shown in a buffer with a minimum `@sharability` of 0.5 (personal).  Use this command to redefine the minimum sharability, typing [0-4] or [zasdf] for 0.0 through 1.0 after the prompt.
 
-### Set default sharability (C-c C-s C-d [n])
-
-Normally, the default `@sharability` for the view -- i.e. the `@sharability` of new atoms created in the view -- is set to the `@sharability` of the root of the view.  Use this command to set a new default, typing [1-4] or [asdf] for 0.25 through 1.0 after the prompt.
-
 ### Switch to forward view (C-c C-v f)
 
 Views in Brain-mode are "forward" by default: the children of an atom in the tree view are its children in the graph.  This command switches back to the default view.
@@ -96,10 +90,6 @@ Views in Brain-mode are "forward" by default: the children of an atom in the tre
 ### Switch to backward view (C-c C-v b)
 
 A "backward" view shows an atom's parents beneath the atom in the tree view, grandparents beneath those, and so on.  This command switches to a "backward" view from a forward view.
-
-### Toggle inference view style (C-c C-v i)
-
-Switches between the default view style and the inference view style.  The latter is only meaningful if class inference is enabled.
 
 ### Switch to read-only view (C-c C-v r)
 
@@ -272,10 +262,6 @@ This command creates a tab-separated file listing all abstract edges in the know
 
 This command creates a tab-separated file listing all atom vertices in the graph, along with a selection of their properties and other metadata (`@created`, `@__id`, `@weight`, `@sharability, classification and in/out scores, `@value`, and `@alias`).
 
-### Export RDF (C-c C-w r)
-
-Extend-o-Brain contains an experimental class inference system which is normally turned off to save CPU cycles.  If you enable it, and you understand its features and limitations, you can export an RDF dump of your knowledge base in controlled vocabularies including FOAF, DC Terms, and others.
-
 ### Export LaTeX (C-c C-w l)
 
 A special feature for those in academia.  Write your PhD thesis in Brain-mode and export it in LaTeX!  It has been done.
@@ -301,10 +287,6 @@ This command finds all atoms with identical values, and displays them in a buffe
 This command finds all atoms with no parents.  It may be used to discover components of the graph which are not well connected.
 
 # Miscellaneous commands
-
-### Infer classes (C-c i)
-
-While automated class inference is disabled by default, you can manually execute a round of inference using this command.  Four rounds are needed to classify all atoms in a fresh graph.
 
 ### Insert current date (C-c C-a d)
 
