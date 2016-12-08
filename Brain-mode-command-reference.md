@@ -23,6 +23,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Shortcut search (C-c o)](#shortcut-search-c-c-o)
       * [Search external services (C-c C-t C-b [aedgmstwy])](#search-external-services-c-c-c-t-c-b-aedgmstwy)
 * [Editing](#editing)
+   * [New view (C-c n)](#new-view-c-c-n)
    * [Push view (C-c p)](#push-view-c-c-p)
    * [Setting properties](#setting-properties)
       * [Set an atom's weight (C-c C-t C-w [n])](#set-an-atoms-weight-c-c-c-t-c-w-n)
@@ -192,6 +193,10 @@ Sometimes it is expedient to search on the text of an atom in an external servic
 # Editing
 
 Extend-o-Brain uses a lens system for editing; its tree views may be edited as text in Brain-mode's buffers, then mapped back to vertices and nodes on the back end.  There are view-level and atom-level edit operations. 
+
+### New view (C-c n)
+
+Possibly the first command you will need.  This command creates a new atom and opens an (empty) view of that atom.  You can then add children to the atom.  You should only need to use `C-c n` once per graph.
 
 ### Push view (C-c p)
 
