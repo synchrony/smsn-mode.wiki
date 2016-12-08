@@ -130,7 +130,7 @@ They appear like:
 ```
 * {{{}}}
 ```
-You may push buffers with minimized verbatim blocks without losing their content.
+You may push view buffers with minimized verbatim blocks without losing their content.
 
 ### Set value truncation length (C-c C-v t)
 
@@ -159,7 +159,7 @@ The `@alias` property is commonly used to link an atom with a Web page.  Use thi
 * The GNU Operating System and the Free Software Movement (web page)
                 @alias https://www.gnu.org/
 ```
-After you push the view, you can visit the page by placing point on the atom and typing "C-c C-t C-a b".  See also the [Extend-o-Brain Chrome plugin](https://github.com/joshsh/smsn/tree/master/smsn-chrome-plugin), which creates bookmarks for use in Brain-mode.
+After you push the view, you can visit the page by placing point on the atom and typing "C-c C-t C-a b".  See also the [SmSn Chrome plugin](https://github.com/joshsh/smsn/tree/master/smsn-chrome-plugin), which creates bookmarks for use in Brain-mode.
 
 ### Visit URL in browser (C-c C-t a)
 
@@ -192,7 +192,7 @@ Sometimes it is expedient to search on the text of an atom in an external servic
 
 # Editing
 
-Extend-o-Brain uses a lens system for editing; its tree views may be edited as text in Brain-mode's buffers, then mapped back to vertices and nodes on the back end.  There are view-level and atom-level edit operations. 
+Extend-o-Brain uses a lens system for editing graphs; its tree views may be edited as text in Brain-mode's buffers, and are then mapped back to vertices and edges in the graph database.  There are view-level and atom-level edit operations. 
 
 ### New view (C-c n)
 
