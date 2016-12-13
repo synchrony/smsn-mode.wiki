@@ -55,6 +55,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Insert current time, with seconds (C-c C-a s)](#insert-current-time-with-seconds-c-c-c-a-s)
       * [Copy atom's value to clipboard (C-c v)](#copy-atoms-value-to-clipboard-c-c-v)
       * [Copy atom reference to clipboard (C-c r)](#copy-atom-reference-to-clipboard-c-c-r)
+      * [Copy root reference to clipboard (C-c .)](#copy-root-reference-to-clipboard-c-c-)
       * [Get atom info (C-c C-t i)](#get-atom-info-c-c-c-t-i)
       * [Kill other buffers (C-x C-k o)](#kill-other-buffers-c-x-c-k-o)
       * [Toggle move/edit submode (C-c m)] (#toggle-moveedit-submode-c-c-m)
@@ -338,6 +339,10 @@ This command copies the value of an atom to the system clipboard (as opposed to 
 ### Copy atom reference to clipboard (C-c r)
 
 This command will copy a reference for the atom at point to the system clipboard (e.g. "* :SBZFumn:").  This reference can be pasted into another view.
+
+### Copy root reference to clipboard (C-c .)
+
+This command will copy a reference for the root of the current view to the system clipboard.  See also `C-c r`.
 
 ### Get atom info (C-c C-t i)
 
