@@ -19,6 +19,7 @@ This page contains a description of all of the main command shortcuts supported 
       * [Visit URL in browser (C-c C-t a)](#visit-url-in-browser-c-c-c-t-a)
       * [Visit URL at point (C-c C-b)](#visit-url-at-point-c-c-c-b)
       * [Free-text search (C-c s)](#free-text-search-c-c-s)
+      * [Search on atom at point (C-c C-t s)](#search-on-atom-at-point-c-c-c-t-s)
       * [Acronym search (C-c a)](#acronym-search-c-c-a)
       * [Shortcut search (C-c o)](#shortcut-search-c-c-o)
       * [Search external services (C-c C-t C-b [aedgmstwy])](#search-external-services-c-c-c-t-c-b-aedgmstwy)
@@ -172,7 +173,11 @@ Provided that there is a URL at point, this command will open it in the system's
 
 ### Free-text search (C-c s)
 
-One of the simplest way to find atoms is by searching on their values.  Exend-o-Brain inherits Neo4j's Lucene query syntax, a reference of which can be found [here](http://lucene.apache.org/core/3_5_0/queryparsersyntax.html).  For example, to find atoms which mention Albert Einstein, type "Albert Einstein" at the prompt.  To find people whose name begins with Albert, type "Albert*".  A list of search results, ordered by a combination of relevance and atom `@weight`, is provided in a new buffer.
+One of the simplest way to find atoms is by searching on their values.  Exend-o-Brain inherits Neo4j's Lucene query syntax, a reference of which can be found [here](http://lucene.apache.org/core/3_5_0/queryparsersyntax.html).  For example, to find atoms which mention Albert Einstein, type "Albert Einstein" at the prompt.  To find people named Albert, type "Albert*".  A list of search results, ordered by a combination of relevance and atom `@weight`, is provided in a new buffer.
+
+### Search on atom at point (C-c C-t s)
+
+A convenience function which searches on the value of the atom at point.  This is useful for identifying duplicate topics.
 
 ### Acronym search (C-c a)
 
