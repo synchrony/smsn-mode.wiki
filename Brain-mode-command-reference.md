@@ -151,7 +151,7 @@ These commands are used to retrieve atoms from the graph back-end, and to naviga
 
 This command creates a new tree view with the atom at point as root.  This is the usual way to navigate from atom to atom.  All parameters of the current view are applied to the new view.
 
-### Open page view (C-c w)]
+### Open page view (C-c w)
 
 This command opens the document associated with the atom at point.  The document can be edited in the buffer and pushed back to the graph with the same command (C-c p) you would use to push a tree view.
 
