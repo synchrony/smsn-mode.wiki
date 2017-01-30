@@ -13,7 +13,8 @@ This page contains a description of all of the main command shortcuts supported 
       * [Set value truncation length (C-c C-v t)](#set-value-truncation-length-c-c-c-v-t)
       * [History view (C-c h)](#history-view-c-c-h)
 * [Navigation and search](#navigation-and-search)
-      * [Open atom view (C-c t)](#open-atom-view-c-c-t)
+      * [Open tree view (C-c t)](#open-tree-view-c-c-t)
+      * [Open page view (C-c w)](#open-page-view-c-c-w)
       * [Update atom view (C-c u)](#update-atom-view-c-c-u)
       * [Visit alias in browser (C-c C-t C-a b)](#visit-alias-in-browser-c-c-c-t-c-a-b)
       * [Visit URL in browser (C-c C-t a)](#visit-url-in-browser-c-c-c-t-a)
@@ -146,9 +147,13 @@ This command displays a list of the last atoms visited.
 
 These commands are used to retrieve atoms from the graph back-end, and to navigate from atom to atom.
 
-### Open atom view (C-c t)
+### Open tree view (C-c t)
 
-This command creates a new view with the atom at point as root.  This is the usual way to navigate from atom to atom.  All parameters of the current view are applied to the new view.
+This command creates a new tree view with the atom at point as root.  This is the usual way to navigate from atom to atom.  All parameters of the current view are applied to the new view.
+
+### Open page view (C-c w)]
+
+This command opens the document associated with the atom at point.  The document can be edited in the buffer and pushed back to the graph with the same command (C-c p) you would use to push a tree view.
 
 ### Update atom view (C-c u)
 
