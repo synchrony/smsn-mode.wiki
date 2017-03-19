@@ -60,7 +60,7 @@ This page contains a description of all of the main command shortcuts supported 
    * [Copy root reference to clipboard (C-c .)](#copy-root-reference-to-clipboard-c-c-)
    * [Get atom info (C-c C-t i)](#get-atom-info-c-c-c-t-i)
    * [Kill other buffers (C-x C-k o)](#kill-other-buffers-c-x-c-k-o)
-   * [Toggle move/edit submode (C-c m)] (#toggle-moveedit-submode-c-c-m)
+   * [Toggle move/edit submode (C-c m)](#toggle-moveedit-submode-c-c-m)
 
 # Graph views
 
