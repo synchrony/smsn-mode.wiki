@@ -3,7 +3,7 @@ Welcome to Semantic Synchrony.
 SmSn-mode is an Emacs major mode for personal knowledge graphs.  Use it in combination with [Semantic Synchrony](https://github.com/synchrony/smsn), the server which stores and queries your data.
 
 Contents of this wiki:
-* [Brain-mode command reference](https://github.com/synchrony/brain-mode/wiki/Brain-mode-command-reference)
+* [Command reference](https://github.com/synchrony/smsn-mode/wiki/Command-reference)
 
 See also [Semantic Synchrony installation](https://github.com/synchrony/smsn/wiki/Installation).
 
