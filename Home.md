@@ -5,6 +5,6 @@ SmSn-mode is an Emacs major mode for personal knowledge graphs.  Use it in combi
 Contents of this wiki:
 * [Brain-mode command reference](https://github.com/synchrony/brain-mode/wiki/Brain-mode-command-reference)
 
-See also [Extend-o-Brain installation](https://github.com/synchrony/smsn/wiki/Extend-o-Brain-installation).
+See also [Semantic Synchrony installation](https://github.com/synchrony/smsn/wiki/Installation).
 
 **Credits**: SmSn-mode is written and maintained by [Joshua Shinavier](https://github.com/joshsh) and [Jeffrey Brown](https://github.com/JeffreyBenjaminBrown).
