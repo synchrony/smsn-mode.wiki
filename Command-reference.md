@@ -15,6 +15,7 @@ This page contains a description of all of the main command shortcuts supported 
 * [Navigation and search](#navigation-and-search)
    * [Open tree view (C-c t)](#open-tree-view-c-c-t)
    * [Open page view (C-c w)](#open-page-view-c-c-w)
+   * [Prompt and open tree view (C-c o)](#prompt-and-open-tree-view-c-c-o)
    * [Update atom view (C-c u)](#update-atom-view-c-c-u)
    * [Visit alias in browser (C-c C-t C-a b)](#visit-alias-in-browser-c-c-c-t-c-a-b)
    * [Visit URL in browser (C-c C-t a)](#visit-url-in-browser-c-c-c-t-a)
@@ -22,7 +23,7 @@ This page contains a description of all of the main command shortcuts supported 
    * [Free-text search (C-c s)](#free-text-search-c-c-s)
    * [Search on atom at point (C-c C-t s)](#search-on-atom-at-point-c-c-c-t-s)
    * [Acronym search (C-c a)](#acronym-search-c-c-a)
-   * [Shortcut search (C-c o)](#shortcut-search-c-c-o)
+   * [Shortcut search (C-c x)](#shortcut-search-c-c-x)
    * [Search external services (C-c C-t C-b [aedgmstwy])](#search-external-services-c-c-c-t-c-b-aedgmstwy)
 * [Editing](#editing)
    * [New view (C-c n)](#new-view-c-c-n)
@@ -155,6 +156,10 @@ This command creates a new tree view with the atom at point as root.  This is th
 
 This command opens the document associated with the atom at point.  The document can be edited in the buffer and pushed back to the graph with the same command (C-c p) you would use to push a tree view.
 
+### Prompt and open tree view (C-c o)
+
+This command prompts for an atom id, then opens a tree view of that atom.
+
 ### Update atom view (C-c u)
 
 This command refreshes the current atom view from the graph back-end.  Any changes made to the view buffer are discarded.
@@ -188,7 +193,7 @@ A convenience function which searches on the value of the atom at point.  This i
 
 Atoms with name-like values are indexed not only on the complete value, but also on the first letters of each word.  This command searches on these "acronyms" using Lucene syntax.  For example, a search on "ae" will retrieve Albert Einstein.  A search on "ae*" will retrieve Albert Einstein as well as the atom named "Albert Einstein's family".
 
-### Shortcut search (C-c o)
+### Shortcut search (C-c x)
 
 The `@shortcut` property is used to store user-defined shortcuts for atoms.  These are typically set using the Ripple client, but may be set in Brain-mode using an annotation, e.g.
 ```
