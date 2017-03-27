@@ -1,2 +1,5 @@
+statement
+  statement
+
 * test
   * test
