@@ -1,5 +1,5 @@
 
-# edit-mode shortcuts
+# Edit-mode shortcuts
 
 ## `C-c s`: Search for text
 
@@ -11,7 +11,8 @@
 
 ## `C-c h`: View this session's history of notes visited
 
-# move-submode shortcuts
+
+# Move-submode shortcuts
 
 ## `C-c m`: Toggle between edit-submode and move-submode.
 
@@ -71,7 +72,8 @@ The view can be assigned a minimum sharability -- useful when viewing notes that
 
 When two knowledge graphs are merged, it is possible to merge selectively, sharing only those nodes with a sharability higher than some threshold.
 
-# frame, buffer or window shortcuts (built into Emacs)
+
+# Frame, buffer or window shortcuts (built into Emacs)
 
 ## `C-x b`: Move to another buffer. (Tab-completion is available.)
 
