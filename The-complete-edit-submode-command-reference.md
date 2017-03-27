@@ -370,4 +370,3 @@ Closes all Emacs buffers other than the current one.
 ### Toggle move/edit submode (C-c m)
 
 Enter or exit the move/edit submode, which provides efficient commands for line-by-line navigation and editing.
-
