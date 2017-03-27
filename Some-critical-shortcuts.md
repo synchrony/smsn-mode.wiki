@@ -14,7 +14,11 @@
 
 # Move-submode shortcuts
 
+These are only available from move-submode.
+
 ## `C-c m`: Toggle between edit-submode and move-submode.
+
+You'll know you're in move-submode when the cursor is green.
 
 ## `u`: undo
 
