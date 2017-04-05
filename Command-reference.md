@@ -24,7 +24,6 @@ This page contains a description of all of the main command shortcuts supported 
    * [Search on atom at point (C-c C-t s)](#search-on-atom-at-point-c-c-c-t-s)
    * [Acronym search (C-c a)](#acronym-search-c-c-a)
    * [Shortcut search (C-c x)](#shortcut-search-c-c-x)
-   * [Search external services (C-c C-t C-b [aedgmstwy])](#search-external-services-c-c-c-t-c-b-aedgmstwy)
 * [Editing](#editing)
    * [New view (C-c n)](#new-view-c-c-n)
    * [Push view (C-c p)](#push-view-c-c-p)
@@ -62,6 +61,7 @@ This page contains a description of all of the main command shortcuts supported 
    * [Get atom info (C-c C-t i)](#get-atom-info-c-c-c-t-i)
    * [Kill other buffers (C-x C-k o)](#kill-other-buffers-c-x-c-k-o)
    * [Toggle move/edit submode (C-c m)](#toggle-moveedit-submode-c-c-m)
+* [User-defined commands](#user-defined-commands)
 
 # Graph views
 
@@ -201,10 +201,6 @@ The `@shortcut` property is used to store user-defined shortcuts for atoms.  The
   @shortcut gch
 ```
 This command allows you to search for the atom with a given shortcut.
-
-### Search external services (C-c C-t C-b [aedgmstwy])
-
-Sometimes it is expedient to search on the text of an atom in an external service such as Google or Wikipedia.  This command provides access to a small set of commonly-used search services including Amazon, eBay, Delicious, Google, Google Maps, Google Scholar, Twitter, Wikipedia, and YouTube.  To search Google using the atom "books by Douglas Adams", for example, type "C-c C-t C-b g" with point at the atom's line in Emacs.
 
 # Editing
 
@@ -370,3 +366,14 @@ Closes all Emacs buffers other than the current one.
 ### Toggle move/edit submode (C-c m)
 
 Enter or exit the move/edit submode, which provides efficient commands for line-by-line navigation and editing.
+
+# User-defined commands
+
+Don't feel that you are limited to the commands on this page; by examining the SmSn-mode [source code](https://github.com/synchrony/smsn-mode/tree/master/lisp), you can define new commands which serve specific needs.  These can be defined just as easily in your Emacs init file as in the source files themselves.  The example init file contains a number of key bindings like this one, which searches Wikipedia based on the title of a note:
+
+```
+(define-key smsn-mode-map (kbd "C-c C-t C-b w")   (smsn-search-in-browser
+  "Wikipedia" "http://en.wikipedia.org/w/index.php?title=Special%3ASearch&search="))
+```
+
+You can follow the same pattern to add your own bindings.
