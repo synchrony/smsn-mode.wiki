@@ -1,16 +1,16 @@
-
 # Edit-mode shortcuts
 
 ## `C-c s`: Search for text
 
 ## `C-c m`: Toggle between edit-submode and move-submode.
 
+You'll know you're in move-submode when the cursor is green.
+
 ## `C-c p`: Push to graph from view
 
 ## `C-c u`: Pull from graph to view ("update view")
 
 ## `C-c h`: View this session's history of notes visited
-
 
 # Move-submode shortcuts
 
@@ -42,7 +42,9 @@ Remember, to copy the note and not just its text, include the bullet.
 
 For speed, these shortcuts prevent you from having to move your hand from the letters to the arrow keys.
 
-## `o`: move cursor to other buffer
+## `o`: open the note "at point" (under cursor) in another window. (Buffer-list-mode uses the same shortcut to open the file at point in another window.)
+
+## `O`: move cursor to the other window, if there is one
 
 ## `p [value-shortcut]`: set priority
 
@@ -75,7 +77,6 @@ Sharability 0.25 = "private" makes the text red. Sharability 0.5 = "personal" ma
 The view can be assigned a minimum sharability -- useful when viewing notes that have private contents in a public place. New views inherit the minimum from the relative they were opened from.
 
 When two knowledge graphs are merged, it is possible to merge selectively, sharing only those nodes with a sharability higher than some threshold.
-
 
 # Frame, buffer or window shortcuts (built into Emacs)
 
