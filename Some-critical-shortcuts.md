@@ -1,3 +1,4 @@
+
 # Edit-mode shortcuts
 
 ## `C-c s`: Search for text
@@ -42,7 +43,9 @@ Remember, to copy the note and not just its text, include the bullet.
 
 For speed, these shortcuts prevent you from having to move your hand from the letters to the arrow keys.
 
-## `o`: open the note "at point" (under cursor) in another window. (Buffer-list-mode uses the same shortcut to open the file at point in another window.)
+## `o`: open the note "at point" (under cursor) in another window.
+
+Buffer-list-mode uses the same shortcut to open the file at point in another window.
 
 ## `O`: move cursor to the other window, if there is one
 
