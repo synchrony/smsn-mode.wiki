@@ -1,4 +1,5 @@
-(Note to authors: Edit this document not in the wiki, but rather in the graph, at :4z57OdCUi0EwAHVV:.)
+
+(Note to authors: Edit this document not in the wiki, but rather in the graph, at :JwGnhoHw23PfCIyp:.)
 
 # Edit-mode shortcuts
 
