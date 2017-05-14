@@ -1,4 +1,4 @@
-This page contains a description of all of the main command shortcuts supported in Brain-mode.  Some experimental or less frequently used commands are omitted.
+This page contains a description of all of the main command shortcuts supported in SmSn-mode.  Some experimental or less frequently used commands are omitted.
 
 * [Graph views](#graph-views)
    * [Change height of view (C-c C-d [n])](#change-height-of-view-c-c-c-d-n)
@@ -65,7 +65,7 @@ This page contains a description of all of the main command shortcuts supported 
 
 # Graph views
 
-Brain-mode presents a graph of atoms using tree-like partial views.  A number of commands exist for changing the type and parameters of a view: forward or backward with respect to the direction of parent-child relationships, shallow or deep, and public or private.
+SmSn-mode presents a graph of atoms using tree-like partial views.  A number of commands exist for changing the type and parameters of a view: forward or backward with respect to the direction of parent-child relationships, shallow or deep, and public or private.
 
 ### Change height of view (C-c C-d [n])
 
@@ -91,7 +91,7 @@ Views may be restricted to various levels of `@sharability` according to a buffe
 
 ### Switch to forward view (C-c C-v f)
 
-Views in Brain-mode are "forward" by default: the children of an atom in the tree view are its children in the graph.  This command switches back to the default view.
+Views in SmSn-mode are "forward" by default: the children of an atom in the tree view are its children in the graph.  This command switches back to the default view.
 
 ### Switch to backward view (C-c C-v b)
 
@@ -99,7 +99,7 @@ A "backward" view shows an atom's parents beneath the atom in the tree view, gra
 
 ### Switch to read-only view (C-c C-v r)
 
-Brain-mode view buffers are editable by default.  This command allows you to protect a buffer by making it read-only.
+SmSn-mode view buffers are editable by default.  This command allows you to protect a buffer by making it read-only.
 
 ### Switch to read-write view (C-c C-v e)
 
@@ -122,7 +122,7 @@ A convenience function to soft-wrap long lines in views.
 
 ### Minimize/maximize verbatim blocks (C-c C-v v)
 
-Verbatim blocks are used in Brain-mode for text spanning multiple lines.  While you often want to see that text, it sometimes makes the surrounding atoms harder to find.  When you minimize blocks like:
+Verbatim blocks are used in SmSn-mode for text spanning multiple lines.  While you often want to see that text, it sometimes makes the surrounding atoms harder to find.  When you minimize blocks like:
 ```
 * {{{
 This is
@@ -171,7 +171,7 @@ The `@alias` property is commonly used to link an atom with a Web page.  Use thi
 * The GNU Operating System and the Free Software Movement (web page)
                 @alias https://www.gnu.org/
 ```
-After you push the view, you can visit the page by placing point on the atom and typing "C-c C-t C-a b".  See also the [SmSn Chrome plugin](https://github.com/joshsh/smsn/tree/master/smsn-chrome-plugin), which creates bookmarks for use in Brain-mode.
+After you push the view, you can visit the page by placing point on the atom and typing "C-c C-t C-a b".  See also the [SmSn Chrome plugin](https://github.com/joshsh/smsn/tree/master/smsn-chrome-plugin), which creates bookmarks for use in SmSn-mode.
 
 ### Visit URL in browser (C-c C-t a)
 
@@ -183,7 +183,7 @@ Provided that there is a URL at point, this command will open it in the system's
 
 ### Free-text search (C-c s)
 
-One of the simplest way to find atoms is by searching on their values.  Exend-o-Brain inherits Neo4j's Lucene query syntax, a reference of which can be found [here](http://lucene.apache.org/core/3_5_0/queryparsersyntax.html).  For example, to find atoms which mention Albert Einstein, type "Albert Einstein" at the prompt.  To find people named Albert, type "Albert*".  A list of search results, ordered by a combination of relevance and atom `@weight`, is provided in a new buffer.
+One of the simplest way to find atoms is by searching on their values.  Semantic Synchrony inherits Neo4j's Lucene query syntax, a reference of which can be found [here](http://lucene.apache.org/core/3_5_0/queryparsersyntax.html).  For example, to find atoms which mention Albert Einstein, type "Albert Einstein" at the prompt.  To find people named Albert, type "Albert*".  A list of search results, ordered by a combination of relevance and atom `@weight`, is provided in a new buffer.
 
 ### Search on atom at point (C-c C-t s)
 
@@ -195,7 +195,7 @@ Atoms with name-like values are indexed not only on the complete value, but also
 
 ### Shortcut search (C-c x)
 
-The `@shortcut` property is used to store user-defined shortcuts for atoms.  These are typically set using the Ripple client, but may be set in Brain-mode using an annotation, e.g.
+The `@shortcut` property is used to store user-defined shortcuts for atoms.  These are typically set using the Ripple client, but may be set in SmSn-mode using an annotation, e.g.
 ```
 * my slideshow on the Great Collapsing Hrung disaster
   @shortcut gch
@@ -204,7 +204,7 @@ This command allows you to search for the atom with a given shortcut.
 
 # Editing
 
-Extend-o-Brain uses a lens system for editing graphs; its tree views may be edited as text in Brain-mode's buffers, and are then mapped back to vertices and edges in the graph database.  There are view-level and atom-level edit operations. 
+Semantic Synchrony uses a lens system for editing graphs; its tree views may be edited as text in SmSn-mode's buffers, and are then mapped back to vertices and edges in the graph database.  There are view-level and atom-level edit operations. 
 
 ### New view (C-c n)
 
@@ -212,11 +212,11 @@ Possibly the first command you will need.  This command creates a new atom and o
 
 ### Push view (C-c p)
 
-This command pushes the current atom view to the graph back-end.  A difference is computed between the current state of the view and a corresponding view on the back-end, then the difference is applied, updating the graph to match the view.  This is the usual way to edit a knowledge base through Brain-mode.
+This command pushes the current atom view to the graph back-end.  A difference is computed between the current state of the view and a corresponding view on the back-end, then the difference is applied, updating the graph to match the view.  This is the usual way to edit a knowledge base through SmSn-mode.
 
 ## Setting properties
 
-The four properties which influence an atom's appearance (color, weight, and font style) in a Brain-mode view are `@weight`, `@sharability`, `@priority`, `@alias`.  All but the last of these can be set on the atom at point with the following shortcuts.
+The four properties which influence an atom's appearance (color, weight, and font style) in a SmSn-mode view are `@weight`, `@sharability`, `@priority`, `@alias`.  All but the last of these can be set on the atom at point with the following shortcuts.
 
 ### Set an atom's weight (C-c C-t C-w [n])
 
@@ -268,7 +268,7 @@ For example, typing "C-c C-a C-s 2" results in an annotation like:
 
 ## Importing data
 
-Extend-o-Brain data normally resides in a [Neo4j](https://neo4j.com/) graph database, and gradually changes over time as you interact with it through Brain-mode.  For bulk import of data, the following commands are provided.
+Semantic Synchrony data normally resides in a [Neo4j](https://neo4j.com/) graph database, and gradually changes over time as you interact with it through SmSn-mode.  For bulk import of data, the following commands are provided.
 
 ### Import GraphML (C-c C-r g)
 
@@ -276,7 +276,7 @@ This command will import to the current graph a knowledge previously exported in
 
 ### Import Freeplane XML (C-c C-r f)
 
-For those migrating to Brain-mode from Freeplane, this command is your friend.  You may specify a single file, or a directory of files to import.  These are translated to the Extend-o-Brain data model and added to the current graph.
+For those migrating to SmSn-mode from Freeplane, this command is your friend.  You may specify a single file, or a directory of files to import.  These are translated to the Semantic Synchrony data model and added to the current graph.
 
 ## Exporting data
 
@@ -284,7 +284,7 @@ Several commands are available for exporting your knowledge base -- or slices of
 
 ### Export GraphML (C-c C-w g)
 
-An Extend-o-Brain knowledge base is a TinkerPop-compatible property graph which can be exported in the [GraphML](http://graphml.graphdrawing.org/) format.  This can be used as a way to save and back up your data, or import it into another application.
+A Semantic Synchrony knowledge base is a TinkerPop-compatible property graph which can be exported in the [GraphML](http://graphml.graphdrawing.org/) format.  This can be used as a way to save and back up your data, or import it into another application.
 
 You can export either your entire graph or a more public slice of your graph by first setting the minimum `@sharability` of your buffer.  You can tell which atoms will be exported based on the color of the file name prompt that will appear.  For example, if the prompt is red, all atoms and their relationships will be exported.  If the prompt is amber, private information (i.e. with a `@sharability` of 0.25 or less) will be excluded from the exported graph, and so on.
 
@@ -298,7 +298,7 @@ This command creates a tab-separated file listing all atom vertices in the graph
 
 ### Export LaTeX (C-c C-w l)
 
-A special feature for those in academia.  Write your PhD thesis in Brain-mode and export it in LaTeX!  It has been done.
+A special feature for those in academia.  Write your PhD thesis in SmSn-mode and export it in LaTeX!  It has been done.
 
 # Global graph operations
 
