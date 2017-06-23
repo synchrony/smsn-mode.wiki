@@ -11,17 +11,19 @@ Each line of the buffer lists a note's title. The two numbers on the right count
 
 The backward view is similar, but rather than listing notes belonging to the visited note, the buffer lists notes to which the visited note belongs.
 
-# Edit submode, move-submode, and built-in commands
-
-Every command normally available in Emacs is available when Emacs is in smsn-mode. Shortcuts that begin with `C-c` are specific to smsn-mode. Other shortcuts that start with `C-` or `M-` are built into Emacs. Move-submode, which is part of smsn-mode, offers some commands that don't require a modifier key. For instance, when in move-submode, you can press `b` to see a backward-view -- handy, but it means the letter `b` is not available for ordinary text entry.
-
-When you switch to move-submode, a message says so in the minibuffer, and the cursor becomes green. (Unless you're using smsn in the emacs-smsn docker bundle, in which case the cursor cannot change color.)
+# SmSn edit-submode, SmSn move-submode, and built-in Emacs commands
 
 #### `C-c m`: Toggle smsn-mode between edit-submode (the default) and move-submode.
 
+Some commands are not always available.
+
+Shortcuts that begin with `C-c` are only available in smsn-mode. Other shortcuts that start with `C-` or `M-` are built into Emacs. Every command normally available in Emacs is available when Emacs is in smsn-mode. Move-submode, which is part of smsn-mode, offers some commands that don't require a modifier key. For instance, when in move-submode, you can press `b` to see a backward-view -- handy, but it means the letter `b` is not available for ordinary text entry.
+
+When you switch to move-submode, a message says so in the minibuffer, and the cursor becomes green. (Unless you're using smsn in the emacs-smsn docker bundle, in which case the cursor cannot change color.)
+
 # Moving the cursor
 
-#### `i`,`j`,`k`,`l` = one space up, left, down, right
+#### `i`,`j`,`k`,`l`: move cursor one space up, left, down, right
 
 For speed, these shortcuts free you from having to move your hand between the letters and the arrow keys.
 
@@ -37,13 +39,13 @@ To move by many spaces instead of one, use a capital letter instead of a lowerca
 
 #### `o`: open the note "at point" (under the cursor) in another window.
 
-Buffer-list-mode uses the same shortcut to open the file at point in another window.
-
 #### `C-c s`: Search for text.
 
 The search uses Lucene syntax. Examples of valid searches include `cat`, `cat*` (words that start with "cat"), `cats OR dogs`, `cats AND dogs`, `(cats OR dogs) AND "ironic contemplation"`, ...
 
 #### `C-c h`: View this session's history of notes visited
+
+#### `q`: Close this buffer.
 
 # Changing the view
 
@@ -67,7 +69,7 @@ You could reasonably call this "reload". It's nice to have because your edits fr
 
 # Changing the data ("editing")
 
-To edit a note's `title` (its text), just change the text where you see it. (Just be sure not to edit the note's leading bullet, or the space immediately after that bullet -- some hidden characters in that space encode the note's ID, which is a random-looking string like ":Y2rcZ4zKAoCBRfBw:".)
+To edit a note's `title` (its text), just change the text where you see it. Just be sure not to edit the note's leading bullet, or the space immediately after that bullet, because some hidden characters in that space encode the note's ID. The ID is a random-looking string like ":Y2rcZ4zKAoCBRfBw:".
 
 #### `C-c n`: Create and visit a new note.
 
@@ -111,7 +113,7 @@ You could reasonably call this "reload". It's nice to have because your edits fr
 
 # Frame, buffer or window shortcuts
 
-Emacs "frames" contain Emacs "windows", which display Emacs "buffers". The buffer is some text, the window is the thing that shows you a buffer, and the frame holds some windows. "What everyone else in the world calls [windows are called “frames” by emacs](https://blasphemousbits.wordpress.com/2007/05/04/learning-emacs-part-4-buffers-windows-and-frames/)."
+Emacs "frames" contain Emacs "windows", which display Emacs "buffers". The buffer is some text, the window is the thing that shows you a buffer, and the frame holds some windows. ("What everyone else in the world calls [windows are called “frames” by emacs](https://blasphemousbits.wordpress.com/2007/05/04/learning-emacs-part-4-buffers-windows-and-frames/).")
 
 #### `C-x b`: Show another buffer in this window. The user is prompted for the name of the other window. Tab-completion (even from the middle of words) is available.
 
@@ -128,5 +130,3 @@ Emacs "frames" contain Emacs "windows", which display Emacs "buffers". The buffe
 #### `C-x 5 2`: Create another frame
 
 #### `o`: open the note "at point" (under the cursor) in another window.
-
-Buffer-list-mode uses the same shortcut to open the file at point in another window.
