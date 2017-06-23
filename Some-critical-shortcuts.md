@@ -1,6 +1,26 @@
 
 (Note to authors: Edit this document not in the wiki, but rather in the graph, at :JwGnhoHw23PfCIyp:.)
 
+# Reading the screen
+
+Most of the time, probably, you will be "visiting" a note in the "forward view". To do this is to view its `title` in the title bar and its `content`, which consists of other notes, in the buffer.
+
+Each line of the buffer lists a note's title. The two numbers on the right count "backward branches" (the number of notes to which that note belongs) and "forward branches" (the number which belong to it). A backward branch count is highlighted in yellow if greater than 1. Notes with markdown content carry a purple flag. Notes with markdown content and forward-branches carry a red flag.
+
+The backward view is similar, but rather than listing notes belonging to the visited note, the buffer lists notes to which the visited note belongs.
+
+# Adding notes
+
+## `C-c n`: Create and visit a new note.
+
+It will be (initially) titled "life, the universe, and everything". "Visiting" it means viewing a buffer containing the (currently empty, because it was just created) list of notes that it links to.
+
+## Ordinary typing: Create a new note, linked to from the currently visited node.
+
+The note must begin with a single non-whitespace character, followed by whitespace. Tab indentation can be used to make it a member of a later generation; with no leading whitespace, it is a member of the first generation.
+
+This can only be done from the forward view.
+
 # Edit-submode shortcuts
 
 ## `C-c s`: Search for text.
