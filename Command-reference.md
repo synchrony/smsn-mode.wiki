@@ -1,4 +1,4 @@
-This page contains a description of all of the main command shortcuts supported in SmSn-mode.  Some experimental or less frequently used commands are omitted.
+This page contains a nearly exhaustive description of commands supported in SmSn-mode.  Some experimental or less frequently used commands are omitted.
 
 * [Graph views](#graph-views)
    * [Change height of view (C-c C-d [n])](#change-height-of-view-c-c-c-d-n)
