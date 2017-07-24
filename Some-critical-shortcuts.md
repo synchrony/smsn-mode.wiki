@@ -19,7 +19,7 @@ Some commands are not always available.
 
 Shortcuts that begin with `C-c` are only available in smsn-mode. Other shortcuts that start with `C-` or `M-` are built into Emacs. Every command normally available in Emacs is available when Emacs is in smsn-mode. Move-submode, which is part of smsn-mode, offers some commands that don't require a modifier key. For instance, when in move-submode, you can press `b` to see a backward-view -- handy, but it means the letter `b` is not available for ordinary text entry.
 
-When you switch to move-submode, a message says so in the minibuffer, and the cursor becomes green. (Unless you're using smsn in the emacs-smsn docker bundle, in which case the cursor cannot change color.)
+When you switch to move-submode, a message says so in the minibuffer, and the cursor becomes green. (Unless you're using smsn in the smsn-emacs-too docker bundle, in which case the cursor cannot change color.)
 
 # Moving the cursor
 
