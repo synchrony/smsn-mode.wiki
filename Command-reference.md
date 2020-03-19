@@ -33,13 +33,14 @@ This page contains a nearly exhaustive description of commands supported in SmSn
       * [Set an atom's priority C-c C-t C-p [n])](#set-an-atoms-priority-c-c-c-t-c-p-n)
    * [Inserting properties](#inserting-properties)
       * [Insert weight (C-c C-a C-w [n])](#insert-weight-c-c-c-a-c-w-n)
-      * [Insert sharability (C-c C-a C-s [n])](#insert-sharability-c-c-c-a-c-s-n)
+      * [Insert source (C-c C-a C-s [n])](#insert-source-c-c-c-a-c-s-n)
       * [Insert priority (C-c C-a C-p [n])](#insert-priority-c-c-c-a-c-p-n)
 * [Graph I/O](#graph-io)
    * [Importing data](#importing-data)
       * [Import GraphML (C-c C-r g)](#import-graphml-c-c-c-r-g)
       * [Import Freeplane XML (C-c C-r f)](#import-freeplane-xml-c-c-c-r-f)
    * [Exporting data](#exporting-data)
+      * [Export VCS (C-c C-w c)](#export-vcs-c-c-c-w-c)
       * [Export GraphML (C-c C-w g)](#export-graphml-c-c-c-w-g)
       * [Export edges (C-c C-w e)](#export-edges-c-c-c-w-e)
       * [Export vertices (C-c C-w v)](#export-vertices-c-c-c-w-v)
@@ -204,7 +205,7 @@ This command allows you to search for the atom with a given shortcut.
 
 # Editing
 
-Semantic Synchrony uses a lens system for editing graphs; its tree views may be edited as text in SmSn-mode's buffers, and are then mapped back to vertices and edges in the graph database.  There are view-level and atom-level edit operations. 
+Semantic Synchrony uses a lens system for editing graphs; its tree views may be edited as text in SmSn-mode's buffers, and are then mapped back to vertices and edges in the graph database.  There are view-level and atom-level edit operations.
 
 ### New view (C-c n)
 
@@ -244,15 +245,34 @@ For example, typing "C-c C-a C-w 3" results in an annotation like:
     @weight 0.75
 ```
 
-### Insert sharability (C-c C-a C-s [n])
+### Insert source (C-c C-a C-s [n])
 
-This command prompts for a sharability value ([1-4] or [asdf] for 0.25 through 1.0) and appends a corresponding property annotation to set the sharability of an atom.
+This command prompts for a source value, as determined by your smsn.yaml file,  and appends a corresponding property annotation to set the sharability of an atom.
 
-For example, typing "C-c C-a C-s 1" results in an annotation like:
+For example, if your `smsn.yaml` file reads, in relevant part:
+
+```
+sources:
+  -
+    location: ~/Encfs/kb-no-encfs/vcs/private
+    name: private
+    code: a
+    color: 0xcc0000
+  -
+    location: ~/Encfs/kb-no-encfs/vcs/personal
+    name: personal
+    code: s
+    color: 0xcccc00
+```
+
+then, typing "C-c C-a C-s a" adds an annotation like the second line of the following:
+
 ```
 * my big list of things
-    @sharability 0.25
+    @source private
 ```
+
+These `@source` properties determine where your graph will be saved; see the "Export VCS" command for details.
 
 ### Insert priority (C-c C-a C-p [n])
 
@@ -281,6 +301,25 @@ For those migrating to SmSn-mode from Freeplane, this command is your friend.  Y
 ## Exporting data
 
 Several commands are available for exporting your knowledge base -- or slices of your knowledge base -- in various formats.
+
+### Export VCS (C-c C-w c)
+
+This writes your graph to a set of folders intended to be controlled via some VCS like Git or Subversion. Suppose your smsn.yaml file reads, in relevant part:
+
+```
+sources:
+    location: ~/my-graph/vcs/observatorio
+    name: personal
+    code: e
+    color: 0xcc00cc
+  -
+    location: ~/my-graph/vcs/universal
+    name: public
+    code: u
+    color: 0x0000ff
+```
+
+In that case, when you run this command, it will write all your vertices with a property source value of "public" to the public folder, and all your vertices with a property source value of "private" to the private folder. (The codes "e" and "u" are used to set the property; see the "insert source" command.
 
 ### Export GraphML (C-c C-w g)
 
