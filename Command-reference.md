@@ -254,12 +254,12 @@ For example, if your `smsn.yaml` file reads, in relevant part:
 ```
 sources:
   -
-    location: ~/Encfs/kb-no-encfs/vcs/private
+    location: ~/my-graph/vcs/private
     name: private
     code: a
     color: 0xcc0000
   -
-    location: ~/Encfs/kb-no-encfs/vcs/personal
+    location: ~/my-graph/vcs/personal
     name: personal
     code: s
     color: 0xcccc00
