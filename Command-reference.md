@@ -37,7 +37,7 @@ This page contains a nearly exhaustive description of commands supported in SmSn
       * [Insert priority (C-c C-a C-p [n])](#insert-priority-c-c-c-a-c-p-n)
 * [Graph I/O](#graph-io)
    * [Importing data](#importing-data)
-      * [Import VCS (C-c C-r c)]((#import-vcs-c-c-c-r-c)
+      * [Import VCS (C-c C-r c)](#import-vcs-c-c-c-r-c)
       * [Import GraphML (C-c C-r g)](#import-graphml-c-c-c-r-g)
       * [Import Freeplane XML (C-c C-r f)](#import-freeplane-xml-c-c-c-r-f)
    * [Exporting data](#exporting-data)
