@@ -37,6 +37,7 @@ This page contains a nearly exhaustive description of commands supported in SmSn
       * [Insert priority (C-c C-a C-p [n])](#insert-priority-c-c-c-a-c-p-n)
 * [Graph I/O](#graph-io)
    * [Importing data](#importing-data)
+      * [Import VCS (C-c C-r c)]((#import-vcs-c-c-c-r-c)
       * [Import GraphML (C-c C-r g)](#import-graphml-c-c-c-r-g)
       * [Import Freeplane XML (C-c C-r f)](#import-freeplane-xml-c-c-c-r-f)
    * [Exporting data](#exporting-data)
@@ -289,6 +290,29 @@ For example, typing "C-c C-a C-s 2" results in an annotation like:
 ## Importing data
 
 Semantic Synchrony data normally resides in a [Neo4j](https://neo4j.com/) graph database, and gradually changes over time as you interact with it through SmSn-mode.  For bulk import of data, the following commands are provided.
+
+
+### Import VCS (C-c C-r c)
+
+[Caveat! This is Jeff writing what he remembers from a couple years ago; it is untested.)
+
+This reads a graph from a set of folders intended to be controlled via some VCS like Git or Subversion. Suppose your smsn.yaml file reads, in relevant part:
+
+```
+sources:
+    location: ~/my-graph/vcs/observatorio
+    name: personal
+    code: e
+    color: 0xcc00cc
+  -
+    location: ~/my-graph/vcs/universal
+    name: public
+    code: u
+    color: 0x0000ff
+```
+
+In that case, when you run this command, it will read all nodes from the "public" folder and give them the property "public", and do similarly from the "universal" folder, giving them the property "universal".
+
 
 ### Import GraphML (C-c C-r g)
 
